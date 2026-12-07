@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smoovelubebrasil.com.br/sitemap.xml
